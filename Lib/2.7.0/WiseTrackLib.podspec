@@ -8,7 +8,7 @@ Pod::Spec.new do |s|
   s.author           = { 'Mostafa Movahhed' => 'thisismovahhed@gmail.com' }
   s.source           = { :http => 'https://github.com/wisetrack-io/ios-sdk/releases/download/2.7.0/WiseTrackLib.xcframework.zip'}
   s.frameworks       = 'Foundation', 'UIKit'
-  s.ios.deployment_target = '11.0'
+  s.ios.deployment_target = '15.0'
   s.swift_versions   = ["5.0"]
   s.vendored_frameworks = 'WiseTrackLib.xcframework'
 end
